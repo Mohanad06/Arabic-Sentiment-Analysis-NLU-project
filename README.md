@@ -4,9 +4,9 @@
 
 **Classifying Arabic hotel reviews as Positive or Negative with TF-IDF and Logistic Regression**
 
-<!-- After deploying, uncomment and put the real app URL:
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://YOUR-APP-NAME.streamlit.app)
--->
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://arabic-sentiment-analysis-nlu-project.streamlit.app/)
+
+**🔗 Live demo: [arabic-sentiment-analysis-nlu-project.streamlit.app](https://arabic-sentiment-analysis-nlu-project.streamlit.app/)**
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.8-F7931E?logo=scikitlearn&logoColor=white)
@@ -36,7 +36,7 @@ The focus is on a **simple, transparent, and honestly evaluated** pipeline: ever
 | 🧹 **Preprocessing** | Lightweight Arabic normalization that keeps negation words |
 | 🤖 **Model** | TF-IDF (word unigrams + bigrams) → Logistic Regression |
 | 📊 **Accuracy** | **93.93%** on 20,701 unseen reviews (**90.42%** without rating-scale titles) |
-| 🖥️ **Interface** | Streamlit web app that loads the saved model (no retraining) |
+| 🖥️ **Interface** | Streamlit web app that loads the saved model (no retraining) — [try it live](https://arabic-sentiment-analysis-nlu-project.streamlit.app/) |
 
 ---
 
