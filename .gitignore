@@ -1,0 +1,19 @@
+# Dataset files (large; recreate with: python src/data_loader.py && python src/train.py)
+data/
+
+# Local discussion notes (not part of the code)
+DISCUSSION.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors / tools
+.vscode/
+.idea/
+.claude/
+
+# Streamlit secrets
+.streamlit/secrets.toml

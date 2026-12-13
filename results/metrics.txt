@@ -1,0 +1,40 @@
+Full test set
+Number of test reviews: 20,701
+Accuracy: 0.9393
+
+              precision    recall  f1-score   support
+
+    negative     0.9449    0.9336    0.9392     10390
+    positive     0.9339    0.9451    0.9395     10311
+
+    accuracy                         0.9393     20701
+   macro avg     0.9394    0.9393    0.9393     20701
+weighted avg     0.9394    0.9393    0.9393     20701
+
+
+Subset A: reviews WITH a rating-scale title
+Number of test reviews: 9,134
+Accuracy: 0.9838
+
+              precision    recall  f1-score   support
+
+    negative     0.9834    0.9820    0.9827      4286
+    positive     0.9841    0.9854    0.9847      4848
+
+    accuracy                         0.9838      9134
+   macro avg     0.9838    0.9837    0.9837      9134
+weighted avg     0.9838    0.9838    0.9838      9134
+
+
+Subset B: reviews WITHOUT a rating-scale title
+Number of test reviews: 11,567
+Accuracy: 0.9042
+
+              precision    recall  f1-score   support
+
+    negative     0.9173    0.8996    0.9084      6104
+    positive     0.8902    0.9094    0.8997      5463
+
+    accuracy                         0.9042     11567
+   macro avg     0.9037    0.9045    0.9040     11567
+weighted avg     0.9045    0.9042    0.9043     11567
