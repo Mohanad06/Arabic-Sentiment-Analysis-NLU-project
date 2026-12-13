@@ -292,7 +292,10 @@ Then open <http://localhost:8501>.
 
 ### 3. Reproduce everything from scratch (optional)
 
+Downloading the dataset needs one extra library that the app itself does not use:
+
 ```bash
+pip install datasets
 python src/data_loader.py     # download the dataset to data/ and print the exploration report
 python src/preprocessing.py   # show before/after cleaning examples
 python src/train.py           # train and save models/sentiment_pipeline.joblib
@@ -317,9 +320,10 @@ python src/predict.py "الفندق نظيف والموظفين محترمين"
 1. Push this repository to GitHub. The trained model in `models/` must be included.
 2. Go to [share.streamlit.io](https://share.streamlit.io) and click **Create app**.
 3. Choose the repository and branch, and set the **main file path** to `app.py`.
-4. Under **Advanced settings**, choose **Python 3.12**.
+4. Under **Advanced settings**, choose **Python 3.12** (recommended; 3.14 also works).
 5. Click **Deploy**. Streamlit installs `requirements.txt` and serves the app.
-The app only **loads** the saved model and never retrains it. The library versions in `requirements.txt` are pinned to the versions used for training, so the saved model loads correctly.
+
+The app only **loads** the saved model and never retrains it. `requirements.txt` contains only what the app needs, and `scikit-learn` is pinned to the version used for training so the saved model loads correctly.
 
 ---
 

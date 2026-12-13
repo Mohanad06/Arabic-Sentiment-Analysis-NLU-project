@@ -40,7 +40,12 @@ def download_dataset() -> pd.DataFrame:
     """
     # Imported here so the rest of the file still works without the library
     # once the CSV already exists.
-    from datasets import load_dataset
+    try:
+        from datasets import load_dataset
+    except ImportError:
+        print("ERROR: The 'datasets' library is needed to download the data.")
+        print("Install it with:  pip install datasets")
+        sys.exit(1)
 
     print(f"Downloading '{DATASET_ID}' from Hugging Face ...")
     try:
